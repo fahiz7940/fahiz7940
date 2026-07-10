@@ -353,7 +353,7 @@ Let's discuss development workflows, technology integrations, or open-source opp
 
 <!--
 ========================================================================
-  APPENDIX: HOW TO ACTIVATE THE CONTRIBUTION SNAKE ANIMATION
+  APPENDIX A: HOW TO ACTIVATE THE CONTRIBUTION SNAKE ANIMATION
 ========================================================================
   Create a file in your repository: '.github/workflows/generate-snake.yml'
   and paste the following code:
@@ -391,5 +391,44 @@ Let's discuss development workflows, technology integrations, or open-source opp
             build_dir: dist
           env:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+========================================================================
+  APPENDIX B: CUSTOMIZING STATS, TROPHIES, AND SHIELDS.IO BADGES
+========================================================================
+  You can customize the appearance of the dynamic widgets used in this
+  profile to match your personal brand styling:
+
+  1. SHIELDS.IO BADGES:
+     - URL Format: https://img.shields.io/badge/<LABEL>-<VALUE>-<HEX_COLOR>?style=for-the-badge&logo=<LOGO_NAME>&logoColor=white
+     - Replace <HEX_COLOR> with your choice of accent color.
+     - Browse brand logos at: https://simpleicons.org/
+
+  2. GITHUB README STATS CARDS:
+     - Theme custom parameters can be altered directly in the image URLs.
+     - Current palette:
+       * title_color=39F3FF (Neon Cyan)
+       * icon_color=B57CFF (Neon Purple)
+       * text_color=E1E1FF (Off-white)
+       * bg_color=0D1117 (Deep Obsidian Blue)
+       * border_color=30363D (Muted Gray)
+     - You can update these values to any hex code without the '#' symbol.
+
+  3. GITHUB PROFILE TROPHIES:
+     - Change the theme parameter in the URL. Available themes include:
+       * dracula, tokyonight, github, radical, solarized, ocean, matrix, etc.
+     - Current configuration uses 'tokyonight' with transparent backgrounds
+       and no frames: theme=tokyonight&no-bg=true&no-frame=true
+
+  4. CONTRIBUTION ACTIVITY GRAPH:
+     - Modify graph custom colors to suit:
+       * bg_color=0D1117
+       * color=39F3FF (Graph label text)
+       * line=B57CFF (Graph lines)
+       * point=E1E1FF (Data points)
+
+  5. RANDOM TECH QUOTES WIDGET:
+     - The quote source API is hosted on vercel. Change theme=tokyonight
+       to edit the layout card appearance.
 ========================================================================
 -->
+
